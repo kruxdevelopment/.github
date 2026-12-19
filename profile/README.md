@@ -1,5 +1,5 @@
-# Krux Development
+# krux.lol
 
-Software engineering and native systems tooling.
+Reverse engineering and game cheats.
 
 - Website: [krux.lol](https://krux.lol)
